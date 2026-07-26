@@ -6,3 +6,5 @@ completed/
 test-page.html
 *.log
 C-CMCP/
+DEPRECATED/
+.env
