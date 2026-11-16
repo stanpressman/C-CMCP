@@ -14,8 +14,8 @@ completed/          # Completed tasks go here
 ```
 
 ### 2. Give Instructions to Claude.ai
-Share the `claude-instructions.md` file with Claude and tell it:
-> "When you have a task for Cursor AI, create a task file in the claude-requests/ directory using the template in claude-instructions.md"
+Share the `claude-instructions.md` and the `task-file-template.md` file with Claude and tell it:
+> "When you have a task for Cursor AI, create a task file.  You can have have it put in claude-requests/ directory using the template in claude-instructions.md or use the downloads directory and paste it to claude-requests/ for more control."
 
 ### 3. Monitor for New Tasks
 Run the monitor script:
@@ -33,7 +33,7 @@ This will:
 When you're ready for Cursor AI to work on an approved task:
 
 **Option A: Manual**
-1. Tell Cursor AI: "Read and process the task in approved/task-[name].md"
+1. Tell Cursor AI: "Read and process the task in approved/task-[name].md"  
 2. I'll read it, implement it, and report back
 
 **Option B: Using Script**
@@ -65,7 +65,7 @@ completed/task-*.md
 ## Example Workflow
 
 1. **Claude creates task:**
-   - Claude writes `claude-requests/task-20260124-143000.md`
+   - Claude writes `claude-requests/task-20260124-143000.md` or you can download the file and copy/paste from your download directory to `claude-requests/`
    - Claude tells you: "I've created a task file for Cursor AI"
 
 2. **You review:**
@@ -74,13 +74,18 @@ completed/task-*.md
    - Type `y` to approve
 
 3. **Cursor AI processes:**
-   - You tell me: "Process the approved task in approved/task-20260124-143000.md"
-   - I read it, implement it, write response
+   - Run `.\process-approved-task.ps1`
+   - You tell Cursor: "Process the approved task in approved/task-20260124-143000.md" or paste the resulting output from the run into Cursor input textblock.
+   - Cursor reads it, implements it, writes response to `cursor-responses/`
 
 4. **You review results:**
-   - Check the code changes I made
+   - Check the code changes made
    - Review `cursor-responses/response-task-20260124-143000.md`
    - Approve or request changes
+
+5. **Have API Claude check Cursor's work:**
+   - Run `.\validate-cursor-work-v7.ps1`  This will send the response file, any modified files and any files connected to modified files for API Claude to review and validate the work done.
+   - Deviations are listed as ADVISORY or BLOCKING with a final recommendation of FAIL, ADVISORY or PASS.
 
 ## Tips
 

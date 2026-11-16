@@ -90,7 +90,7 @@ C-CMCP is a portable workflow package that enables structured, quality-controlle
      
 ## Cost
 
-Validation costs approximately $0.01-0.03 per task using Claude Sonnet 4.5 (varies by task complexity).
+Validation costs approximately $0.04-0.15 per task using Claude Sonnet 4.5 (varies by task complexity).
 
 Example: 100 validated tasks ≈ $1-3 in API costs.
 
@@ -105,7 +105,7 @@ C-CMCP\
 ├── completed\                # Finished tasks (archived)
 ├── monitor-claude-requests.ps1    # Watch for new tasks
 ├── process-approved-task.ps1      # Prepare task for Cursor
-├── validate-cursor-work-v3.ps1    # Run QC validation
+├── validate-cursor-work-v7.ps1    # Run QC validation
 ├── mover.ps1                      # Consolidate files
 ├── task-file-template.md          # Template for creating tasks
 ├── cursor-response-template.md    # Template for Cursor responses
@@ -169,5 +169,5 @@ For issues, questions, or improvements:
 ---
 
 **Version:** 1.1  
-**Last Updated:** May 23, 2026  
+**Last Updated:** November 17, 2026  
 **Status:** Production Ready
