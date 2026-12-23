@@ -71,7 +71,7 @@ C-CMCP is a portable workflow package that enables structured, quality-controlle
 
 5. **Validate the work:**
    ```powershell
-   .\validate-cursor-work-v3.ps1
+   .\validate-cursor-work-v7.ps1
    ```
    - Use another instance of Claude to confirm Cursor's build
 
@@ -90,9 +90,9 @@ C-CMCP is a portable workflow package that enables structured, quality-controlle
      
 ## Cost
 
-Validation costs approximately $0.04-0.15 per task using Claude Sonnet 4.5 (varies by task complexity).
+Validation costs approximately $0.04-0.15 per task using Claude Sonnet 4.6 (varies by task complexity).
 
-Example: 100 validated tasks ≈ $1-3 in API costs.
+Example: 100 validated tasks ≈ $4-15 in API costs.
 
 ## Directory Structure
 
@@ -130,10 +130,10 @@ C-CMCP\
 
 ## Documentation
 
-- [WORKFLOW.md](WORKFLOW.md) - Detailed process walkthrough
-- [SETUP.md](SETUP.md) - Installation and configuration guide
-- [TEMPLATES.md](TEMPLATES.md) - How to use the templates effectively
-- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) - Common issues and solutions
+- [WORKFLOW.md](documentation/WORKFLOW.md) - Detailed process walkthrough
+- [SETUP.md](documentation/SETUP.md) - Installation and configuration guide
+- [TEMPLATES.md](documentation/TEMPLATES.md) - How to use the templates effectively
+- [TROUBLESHOOTING.md](documentation/TROUBLESHOOTING.md) - Common issues and solutions
 
 ## Philosophy
 
@@ -147,7 +147,7 @@ The workflow enforces checkpoints that prevent low-quality work from reaching pr
 
 ## Example Workflow
 
-See [WORKFLOW.md](WORKFLOW.md) for a complete walkthrough with screenshots and examples.
+See [WORKFLOW.md](documentation/WORKFLOW.md) for a complete walkthrough with examples.
 
 ## License
 

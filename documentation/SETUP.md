@@ -52,16 +52,18 @@ C-CMCP\
 ├── validation-reports\
 ├── monitor-claude-requests.ps1
 ├── process-approved-task.ps1
-├── validate-cursor-work-v3.ps1
+├── mover.ps1
+├── validate-cursor-work-v7.ps1
 ├── task-file-template.md
 ├── cursor-response-template.md
 ├── validation-report-template.md
 ├── repo-rules-example.md
 ├── README.md
-├── WORKFLOW.md
-├── SETUP.md
-├── TEMPLATES.md
-└── TROUBLESHOOTING.md
+└── documentation\
+    ├── WORKFLOW.md
+    ├── SETUP.md
+    ├── TEMPLATES.md
+    └── TROUBLESHOOTING.md
 ```
 
 If any directories are missing, create them manually or run the monitor script once (it auto-creates them).
@@ -129,7 +131,7 @@ $headers = @{
 }
 
 $body = @{
-    model = "claude-sonnet-4-20250514"
+    model = "claude-sonnet-4-6"
     max_tokens = 50
     messages = @(@{role = "user"; content = "Hello"})
 } | ConvertTo-Json
@@ -190,7 +192,7 @@ No approved tasks found.
 
 **Test Validation Script:**
 ```powershell
-.\validate-cursor-work-v3.ps1
+.\validate-cursor-work-v7.ps1
 ```
 
 Should display:

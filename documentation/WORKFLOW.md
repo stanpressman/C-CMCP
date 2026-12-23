@@ -162,17 +162,18 @@ Cursor will show you code changes in its interface. **Don't click "Accept" yet**
 
 ### Run Validation Script
 ```powershell
-.\validate-cursor-work-v3.ps1
+.\validate-cursor-work-v7.ps1
 ```
 
 ### What Happens
 1. Script finds task with STATUS: PROCESSING
 2. Reads original task file
 3. Reads Cursor's response file
-4. Calls Anthropic API with both documents
-5. API Claude validates against requirements
-6. Generates structured validation report
-7. Saves report to `validation-reports\`
+4. Reads the source files listed in the response's FILE MANIFEST
+5. Calls the Anthropic API with all of the above
+6. API Claude validates the code against requirements
+7. Generates structured validation report
+8. Saves report to `validation-reports\`
 
 ### Example Output
 ```
@@ -214,7 +215,7 @@ Result: PASS
 - Your call whether to accept as-is or request improvements
 
 ### Cost
-Each validation call costs approximately $0.01-0.03 depending on task complexity.
+Each validation call costs approximately $0.04-0.15 depending on task complexity.
 
 ## Stage 6: Manual Review (You)
 
@@ -335,7 +336,7 @@ Cursor writes response-task-20260209-150000.md documenting changes
 
 **Stage 5: Validation**
 ```
-Run validate-cursor-work-v3.ps1
+Run validate-cursor-work-v7.ps1
 API Claude reviews and reports: PASS ✓
 All requirements met, no critical issues
 ```

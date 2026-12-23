@@ -133,7 +133,7 @@ Should start with `sk-ant-api03-`. If different format, key is wrong.
 
 **Cause:** File being read contains invalid UTF-8 characters (often from Cursor generating HTML with special characters).
 
-**Solution:** Use `validate-cursor-work-v3.ps1` which skips reading file contents.
+**Solution:** Re-save the affected file as UTF-8. The v7 script reads source files as UTF-8 and strips any byte-order mark.
 
 **4. Model Name Wrong**
 
@@ -144,7 +144,7 @@ Should start with `sk-ant-api03-`. If different format, key is wrong.
 
 **Solution:** Update script to use current model:
 ```powershell
-model = "claude-sonnet-4-20250514"
+model = "claude-sonnet-4-6"
 ```
 
 Check console.anthropic.com for current model names.
@@ -291,20 +291,13 @@ ERROR: Response file not found: cursor-responses\response-task-*.md
 
 ### Validation Passes But Manual Test Fails
 
-**Cause:** Validator can only see task file and response file, not actual code in v3.
+**Cause:** The validator reviews the source files listed in Cursor's FILE MANIFEST, but it does not run the code.
 
 **Solution:**
 
-**This is expected behavior with validate-cursor-work-v3.ps1.** 
-
-The v3 script validates based on Cursor's self-reported implementation, not actual code files (to avoid UTF-8 encoding issues).
-
-**Your job:** Manual testing is required. Validation is a pre-filter, not a replacement for testing.
-
-**If you want code-level validation:**
-- Use `validate-cursor-work-v2.ps1` 
-- Ensure files are UTF-8 encoded
-- Accept encoding errors may occur
+1. Check the console output for missing files or "No FILE MANIFEST block found".
+2. If either appears, have Cursor correct the manifest (see `cursor-response-manifest-requirement.md`) and validate again.
+3. Always test manually. Validation is a pre-filter, not a replacement for testing.
 
 ### Validation Fails But Code Looks Correct
 
