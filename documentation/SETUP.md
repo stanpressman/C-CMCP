@@ -53,7 +53,7 @@ C-CMCP\
 ├── monitor-claude-requests.ps1
 ├── process-approved-task.ps1
 ├── mover.ps1
-├── validate-cursor-work-v7.ps1
+├── validate-cursor-work-v8.ps1
 ├── task-file-template.md
 ├── cursor-response-template.md
 ├── validation-report-template.md
@@ -131,8 +131,8 @@ $headers = @{
 }
 
 $body = @{
-    model = "claude-sonnet-4-6"
-    max_tokens = 50
+    model = "claude-sonnet-5-5"
+    max_tokens = 1000
     messages = @(@{role = "user"; content = "Hello"})
 } | ConvertTo-Json
 
@@ -192,7 +192,7 @@ No approved tasks found.
 
 **Test Validation Script:**
 ```powershell
-.\validate-cursor-work-v7.ps1
+.\validate-cursor-work-v8.ps1
 ```
 
 Should display:

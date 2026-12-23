@@ -162,7 +162,7 @@ Cursor will show you code changes in its interface. **Don't click "Accept" yet**
 
 ### Run Validation Script
 ```powershell
-.\validate-cursor-work-v7.ps1
+.\validate-cursor-work-v8.ps1
 ```
 
 ### What Happens
@@ -336,7 +336,7 @@ Cursor writes response-task-20260209-150000.md documenting changes
 
 **Stage 5: Validation**
 ```
-Run validate-cursor-work-v7.ps1
+Run validate-cursor-work-v8.ps1
 API Claude reviews and reports: PASS ✓
 All requirements met, no critical issues
 ```

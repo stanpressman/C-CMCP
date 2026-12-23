@@ -133,7 +133,7 @@ Should start with `sk-ant-api03-`. If different format, key is wrong.
 
 **Cause:** File being read contains invalid UTF-8 characters (often from Cursor generating HTML with special characters).
 
-**Solution:** Re-save the affected file as UTF-8. The v7 script reads source files as UTF-8 and strips any byte-order mark.
+**Solution:** Re-save the affected file as UTF-8. The v8 script reads source files as UTF-8 and strips any byte-order mark.
 
 **4. Model Name Wrong**
 
@@ -144,7 +144,7 @@ Should start with `sk-ant-api03-`. If different format, key is wrong.
 
 **Solution:** Update script to use current model:
 ```powershell
-model = "claude-sonnet-4-6"
+model = "claude-sonnet-5-5"
 ```
 
 Check console.anthropic.com for current model names.

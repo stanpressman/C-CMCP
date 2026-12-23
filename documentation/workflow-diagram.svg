@@ -78,7 +78,7 @@
   <!-- Stage 5: Validation -->
   <rect x="50" y="620" width="700" height="140" class="validation-box" rx="5"/>
   <text x="70" y="645" class="stage-title">Stage 5: QC Validation (API Claude)</text>
-  <text x="70" y="670" class="actor">Actor: validate-cursor-work-v7.ps1 + API Claude</text>
+  <text x="70" y="670" class="actor">Actor: validate-cursor-work-v8.ps1 + API Claude</text>
   <text x="70" y="690" class="stage-desc">Validate implementation against requirements</text>
   <text x="70" y="710" class="stage-desc">Check: MUST requirements met? Code quality? Security?</text>
   <text x="70" y="730" class="file">Output: validation-reports/validation-task-*.md</text>

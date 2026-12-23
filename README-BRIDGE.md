@@ -84,7 +84,7 @@ completed/task-*.md
    - Approve or request changes
 
 5. **Have API Claude check Cursor's work:**
-   - Run `.\validate-cursor-work-v7.ps1`  This will send the response file, any modified files and any files connected to modified files for API Claude to review and validate the work done.
+   - Run `.\validate-cursor-work-v8.ps1`  This will send the response file, any modified files and any files connected to modified files for API Claude to review and validate the work done.
    - Deviations are listed as ADVISORY or BLOCKING with a final recommendation of FAIL, ADVISORY or PASS.
 
 ## Tips

@@ -72,7 +72,7 @@ C-CMCP is a portable workflow package that enables structured, quality-controlle
 
 5. **Validate the work:**
    ```powershell
-   .\validate-cursor-work-v7.ps1
+   .\validate-cursor-work-v8.ps1
    ```
 
 6. **Review and decide:**
@@ -82,7 +82,7 @@ C-CMCP is a portable workflow package that enables structured, quality-controlle
 
 ## Cost
 
-Validation costs approximately $0.04-0.15 per task using Claude Sonnet 4.6 (varies by task complexity).
+Validation costs approximately $0.04-0.15 per task using Claude Sonnet 5.5 (varies by task complexity). This estimate predates v8; thinking tokens are billed as output, so expect higher costs.
 
 Example: 100 validated tasks ≈ $4-15 in API costs.
 
@@ -97,7 +97,7 @@ C-CMCP\
 ├── completed\                # Finished tasks (archived)
 ├── monitor-claude-requests.ps1    # Watch for new tasks
 ├── process-approved-task.ps1      # Prepare task for Cursor
-├── validate-cursor-work-v7.ps1    # Run QC validation
+├── validate-cursor-work-v8.ps1    # Run QC validation
 ├── task-file-template.md          # Template for creating tasks
 ├── cursor-response-template.md    # Template for Cursor responses
 ├── validation-report-template.md  # Template for validation reports
