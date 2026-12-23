@@ -215,7 +215,7 @@ Result: PASS
 - Your call whether to accept as-is or request improvements
 
 ### Cost
-Each validation call costs approximately $0.04-0.15 depending on task complexity.
+Each validation call costs approximately $0.10-0.20 depending on the number of files and the validator model.
 
 ## Stage 6: Manual Review (You)
 

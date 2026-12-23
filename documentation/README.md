@@ -82,9 +82,9 @@ C-CMCP is a portable workflow package that enables structured, quality-controlle
 
 ## Cost
 
-Validation costs approximately $0.04-0.15 per task using Claude Sonnet 5.5 (varies by task complexity). This estimate predates v8; thinking tokens are billed as output, so expect higher costs.
+Validation costs approximately $0.10-0.20 per task using Claude Sonnet 5.5 (varies with the number of files and the validator model).
 
-Example: 100 validated tasks ≈ $4-15 in API costs.
+Example: 100 validated tasks ≈ $10-20 in API costs.
 
 ## Directory Structure
 
